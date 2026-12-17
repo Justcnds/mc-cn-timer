@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.cntimer.shell.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "TimerItemRendererMixin",
+    "TimerMouseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

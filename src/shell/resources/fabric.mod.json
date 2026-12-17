@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "cntimer",
+  "version": "1.0.0",
+  "name": "桌面计时器",
+  "description": "可摆放的 60° 倾角 MC 风格桌面电子计时器（00:00:00 分:秒:毫秒）：右键开始/暂停，左键归零，潜行左键收回。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "license": "MIT",
+  "icon": "assets/cntimer/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cntimer.shell.TimerShellMod"
+    ],
+    "client": [
+      "com.cntimer.shell.TimerShellMod"
+    ],
+    "modmenu": [
+      "com.cntimer.shell.TimerModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "cntimer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
