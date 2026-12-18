@@ -6,7 +6,7 @@ import bpy
 import bmesh
 from mathutils import Vector, Matrix
 
-PROJECT_DIR = r"E:\cursorProject\mc-cn-timer"
+PROJECT_DIR = r"."
 OUT_DIR = os.path.join(PROJECT_DIR, "src", "hot", "resources", "cntimer_models")
 BLEND_OUT = os.path.join(PROJECT_DIR, "blender", "desktop_timer_mc.blend")
 os.makedirs(OUT_DIR, exist_ok=True)

@@ -169,7 +169,7 @@ public class TimerShellMod implements ModInitializer, ClientModInitializer {
     }
 
     private static Path resolveHotJarPath() {
-        Path dev = Path.of("E:\\cursorProject\\mc-cn-timer\\build\\libs\\mc-cn-timer-hot.jar");
+        Path dev = Path.of("build\\libs\\mc-cn-timer-hot.jar");
         if (Files.isRegularFile(dev)) return dev;
         Path cfgDir = FabricLoader.getInstance().getConfigDir().resolve("cntimer");
         Path staged = cfgDir.resolve("hot.jar");

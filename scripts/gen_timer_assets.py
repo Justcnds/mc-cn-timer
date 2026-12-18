@@ -1,9 +1,9 @@
 import os
 from PIL import Image, ImageDraw
 
-PROJECT_DIR = r"E:\cursorProject\mc-cn-timer"
+PROJECT_DIR = r"."
 ICON_PATH = os.path.join(PROJECT_DIR, "src", "shell", "resources", "assets", "cntimer", "icon.png")
-HUB_ICON_PATH = r"E:\cursorProject\mc-cn-hub\src\hot\resources\assets\cnhub\textures\gui\icons\cntimer.png"
+HUB_ICON_PATH = r"..\\mc-cn-hub\\src\hot\resources\assets\cnhub\textures\gui\icons\cntimer.png"
 os.makedirs(os.path.dirname(ICON_PATH), exist_ok=True)
 
 
